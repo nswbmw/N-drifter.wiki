@@ -236,7 +236,7 @@ Redis 返回 PONG 证明连接正常。
 
 Redis 提供了一百多个命令，不知不觉中我们上面就已经介绍了二十几个命令了。Redis 命令都很容易记忆，符合语义并且大部分都遵循一个原则，如：哈希（hash）类型的命令前面会加个 `H` ，链表（list）类型的命令前面会加个 `L` ，集合（set）类型的命令前面会加个 `S` ，有序集合（zset）类型的命令会以 `Z` 开头等等。
 
-更多关于 Redis 的命令请查阅官方文档或者中文翻译版（[www.RedisDoc.com](www.RedisDoc.com)），读者要是想继续深入学习 Redis 的话，建议阅读《Redis 入门指南》。
+更多关于 Redis 的命令请查阅官方文档或者中文翻译版（[www.redisdoc.com](www.redisdoc.com)），读者要是想继续深入学习 Redis 的话，建议阅读《Redis 入门指南》。
 
 ### Redis Desktop Manager ###
 
